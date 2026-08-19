@@ -3,7 +3,7 @@ const express = require('express');
 const app = express();
 
 app.get('/', (req, res) => {
-    res.send('DevOps CI/CD Project Working');
+    res.send('The system is working!');
 });
 
 app.listen(3000, () => {
